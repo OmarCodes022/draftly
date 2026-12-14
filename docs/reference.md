@@ -45,7 +45,7 @@ Good to know before you switch:
 **Tools, with you in control**
 - Built-in `calculate`, a Python sandbox (`run_python`) that you approve before each run and that self-corrects up to 3 attempts, and `web_search` with cited sources (Brave or DuckDuckGo) for trends and news.
 - **File access with permissions**: `read_file`, `write_file`, `create_file` gated by allow/deny rules in `.sensai/settings.json`.
-- **MCP support**: plug in any stdio MCP server through `mcp.json`, every call approved in terminal and web. Sensai also exposes its own MCP server (`python -m sensai.mcp.server`).
+- **MCP support**: plug in any stdio MCP server through `mcp.json`, every call approved in terminal and web. Draftly also exposes its own MCP server (`python -m sensai.mcp.server`).
 
 **Insights and quality**
 - **Usage log**: every model call logged to JSONL; `sensai --stats` or the Insights page show calls, errors, latency, tokens and tools.
@@ -76,7 +76,7 @@ In a chat, type `/` commands such as `/persona`, `/campaign`, `/team`, `/think`,
 
 ## Configuration
 
-Copy [`.env.example`](https://github.com/OmarCodes022/Sensai/blob/main/.env.example) to `.env`. Real environment variables override `.env`, and
+Copy [`.env.example`](https://github.com/OmarCodes022/draftly/blob/main/.env.example) to `.env`. Real environment variables override `.env`, and
 command-line options override both. The most useful ones:
 
 | Variable | Purpose | Default |
@@ -101,7 +101,7 @@ command-line options override both. The most useful ones:
 | `SENSAI_SSH_HOST` | SSH alias for a remote Ollama | none |
 | `SENSAI_MCP_CONFIG` | MCP servers file | `mcp.json` |
 
-**MCP servers**: copy [`mcp.example.json`](https://github.com/OmarCodes022/Sensai/blob/main/mcp.example.json) to `mcp.json`, then `/mcp reload` in
+**MCP servers**: copy [`mcp.example.json`](https://github.com/OmarCodes022/draftly/blob/main/mcp.example.json) to `mcp.json`, then `/mcp reload` in
 the chat (or **Reload MCP** on the web) and `/tools` to see what was loaded:
 
 ```json
@@ -113,10 +113,10 @@ the chat (or **Reload MCP** on the web) and `/tools` to see what was loaded:
 }
 ```
 
-Everything Sensai writes goes to `outputs/` (git-ignored). Details: [Brand facts](user-guide/brand-facts.md),
+Everything Draftly writes goes to `outputs/` (git-ignored). Details: [Brand facts](user-guide/brand-facts.md),
 [Campaign](user-guide/campaign.md), [Guardrails](user-guide/guardrails.md),
 [MCP setup](user-guide/mcp.md), [Tools and sandbox](user-guide/tools.md),
-[Remote Ollama over SSH](https://github.com/OmarCodes022/Sensai/blob/main/docs/operations/remote-ollama.md).
+[Remote Ollama over SSH](https://github.com/OmarCodes022/draftly/blob/main/docs/operations/remote-ollama.md).
 
 ## How it works
 
@@ -150,13 +150,13 @@ SENSAI_TEST_MODEL=gemma3:1b python -m pytest tests/integration -v -rs   # live, 
 
 CI runs the unit suite on every push and pull request to `main`.
 
-The [`evals/`](https://github.com/OmarCodes022/Sensai/tree/main/evals) folder holds model-in-the-loop evaluations that need Ollama:
+The [`evals/`](https://github.com/OmarCodes022/draftly/tree/main/evals) folder holds model-in-the-loop evaluations that need Ollama:
 
 | Eval | What it measures |
 | --- | --- |
-| [`faithfulness/`](https://github.com/OmarCodes022/Sensai/blob/main/evals/faithfulness/README.md) | an LLM judge scores answers for relevance, coherence and faithfulness, and checks how far to trust the judge with planted errors |
-| [`rag/compare.py`](https://github.com/OmarCodes022/Sensai/blob/main/evals/rag/compare.py) | basic vs advanced document search: right sources kept, wrong or outdated ones dropped |
-| [`prompt_compare/`](https://github.com/OmarCodes022/Sensai/blob/main/evals/prompt_compare/README.md) | two dated prompt versions on the same questions, with latency and tokens |
-| [`adversarial/`](https://github.com/OmarCodes022/Sensai/blob/main/evals/adversarial/README.md) | a manual red-teaming runner and attack catalogue |
+| [`faithfulness/`](https://github.com/OmarCodes022/draftly/blob/main/evals/faithfulness/README.md) | an LLM judge scores answers for relevance, coherence and faithfulness, and checks how far to trust the judge with planted errors |
+| [`rag/compare.py`](https://github.com/OmarCodes022/draftly/blob/main/evals/rag/compare.py) | basic vs advanced document search: right sources kept, wrong or outdated ones dropped |
+| [`prompt_compare/`](https://github.com/OmarCodes022/draftly/blob/main/evals/prompt_compare/README.md) | two dated prompt versions on the same questions, with latency and tokens |
+| [`adversarial/`](https://github.com/OmarCodes022/draftly/blob/main/evals/adversarial/README.md) | a manual red-teaming runner and attack catalogue |
 
 See [Testing](developer-guide/testing.md) for the full picture.

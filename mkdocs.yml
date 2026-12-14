@@ -1,8 +1,8 @@
-site_name: Sensai Documentation
-site_description: Documentation of Sensai, a local AI assistant (terminal and web page) for a skincare creator
-site_url: https://omarcodes022.github.io/Sensai/
-repo_name: OmarCodes022/Sensai
-repo_url: https://github.com/OmarCodes022/Sensai
+site_name: Draftly Documentation
+site_description: Documentation of Draftly, a local AI assistant (terminal and web page) for a skincare creator
+site_url: https://omarcodes022.github.io/draftly/
+repo_name: OmarCodes022/draftly
+repo_url: https://github.com/OmarCodes022/draftly
 edit_uri: edit/main/docs/
 docs_dir: docs
 

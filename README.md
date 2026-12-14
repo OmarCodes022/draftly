@@ -1,23 +1,23 @@
-<h1 align="center">Sensai</h1>
+<h1 align="center">Draftly</h1>
 
 <p align="center"><b>Your own AI social media manager, running 100% on your machine.</b><br>
 Posts, captions, DM replies, weekly plans and performance reports, written in your voice and kept on-brand.</p>
 
 <p align="center">
-  <a href="https://github.com/OmarCodes022/Sensai/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/OmarCodes022/Sensai/actions/workflows/tests.yml/badge.svg"></a>
+  <a href="https://github.com/OmarCodes022/draftly/actions/workflows/tests.yml"><img alt="Tests" src="https://github.com/OmarCodes022/draftly/actions/workflows/tests.yml/badge.svg"></a>
   <a href="pyproject.toml"><img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-blue.svg"></a>
-  <a href="https://omarcodes022.github.io/Sensai/"><img alt="Docs" src="https://img.shields.io/badge/docs-online-teal.svg"></a>
+  <a href="https://omarcodes022.github.io/draftly/"><img alt="Docs" src="https://img.shields.io/badge/docs-online-teal.svg"></a>
   <a href="https://ollama.com"><img alt="Runs on Ollama" src="https://img.shields.io/badge/runs%20on-Ollama-black.svg"></a>
   <img alt="Local only" src="https://img.shields.io/badge/data-stays%20local-brightgreen.svg">
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/chat-captions.png" alt="Sensai web UI: two caption drafts for a serum, using only the approved claim, marked as drafts for review" width="900">
+  <img src="docs/screenshots/chat-captions.png" alt="Draftly web UI: two caption drafts for a serum, using only the approved claim, marked as drafts for review" width="900">
 </p>
 
-Sensai is a private AI assistant for content creators. It runs on a local [Ollama](https://ollama.com)
+Draftly is a private AI assistant for content creators. It runs on a local [Ollama](https://ollama.com)
 model, so your brand documents, community messages and stats never leave your computer: no hosted
-service, no account, no telemetry. Everything it writes is a **draft for you to review**. Sensai never
+service, no account, no telemetry. Everything it writes is a **draft for you to review**. Draftly never
 posts, sends or schedules anything on Instagram or any other platform; you stay the one who publishes.
 
 Use it from the **terminal** or from a **web UI** served on `127.0.0.1`. Add `?mock=1` to the web UI's URL for a full demo without a model.
@@ -70,10 +70,10 @@ Before switching niche or platform, read [Using your own brand](docs/reference.m
 
 ## Quickstart
 
-You need Python 3.10+ and [Ollama](https://ollama.com) running (`ollama serve`). The terminal chat runs on macOS and Linux.
+You need Python 3.10+ and [Ollama](https://ollama.com) running (`ollama serve`). The terminal chat runs on macOS and Linux. The code still uses its first name, so the package and commands are `sensai`.
 
 ```bash
-git clone https://github.com/OmarCodes022/Sensai.git && cd Sensai
+git clone https://github.com/OmarCodes022/draftly.git && cd draftly
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt        # installs sensai in editable mode, with pytest
 
@@ -90,11 +90,11 @@ Tool calling and the weekly run work best with a larger model such as `qwen2.5`.
 
 | | |
 | --- | --- |
-| [Features in detail](docs/reference.md#features-in-detail) | everything Sensai can do, grouped by area |
+| [Features in detail](docs/reference.md#features-in-detail) | everything Draftly can do, grouped by area |
 | [Configuration](docs/reference.md#configuration) | environment variables, MCP servers, where files go |
 | [How it works](docs/reference.md#how-it-works) | architecture sketch and the three runtime dependencies |
 | [Tests and evals](docs/reference.md#tests-and-evals) | unit suite (offline), live tests, model-in-the-loop evals |
-| [Full documentation](https://omarcodes022.github.io/Sensai/) | MkDocs site, sources in [`docs/`](docs/README.md) (`pip install -r requirements-docs.txt && mkdocs serve`) |
+| [Full documentation](https://omarcodes022.github.io/draftly/) | MkDocs site, sources in [`docs/`](docs/README.md) (`pip install -r requirements-docs.txt && mkdocs serve`) |
 
 ## License
 
